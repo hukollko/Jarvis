@@ -19,5 +19,5 @@ add_executable(${PROJECT_NAME}
 if(Qt6_FOUND)
     target_link_libraries(${PROJECT_NAME} PRIVATE Qt6::Widgets)
 else()
-    target_link_libraries(` PRIVATE Qt5::Widgets)
+    target_link_libraries(${PROJECT_NAME} PRIVATE Qt5::Widgets)
 endif()
