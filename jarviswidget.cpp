@@ -34,7 +34,7 @@ QVector<int> JarvisWidget::buildHull() const
 
     int start = 0;
     for (int i = 1; i < n; ++i) {
-        if (points[i].x() < points[start].x() || 
+        if (points[i].x() < points[start].x() ||
            (points[i].x() == points[start].x() && points[i].y() > points[start].y())) {
             start = i;
         }
@@ -98,7 +98,8 @@ void JarvisWidget::paintEvent(QPaintEvent *)
     p.setRenderHint(QPainter::Antialiasing);
 
     p.setPen(Qt::black);
-    p.drawText(10, 20, "LKM - tochka, PKM - udalit, Space - postroit, R - 20 tochek, C - ochistit");
+    p.drawText(10, 20, QString::fromUtf8(
+        "ЛКМ - точка, ПКМ - удалить, Space - построить, R - случайные точки, C - очистить"));
 
     hull = buildHull();
 

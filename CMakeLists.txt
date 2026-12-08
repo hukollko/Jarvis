@@ -16,6 +16,10 @@ add_executable(${PROJECT_NAME}
     jarviswidget.h jarviswidget.cpp
 )
 
+if(MSVC)
+    target_compile_options(${PROJECT_NAME} PRIVATE /utf-8)
+endif()
+
 if(Qt6_FOUND)
     target_link_libraries(${PROJECT_NAME} PRIVATE Qt6::Widgets)
 else()
