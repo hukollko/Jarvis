@@ -101,8 +101,6 @@ void JarvisWidget::paintEvent(QPaintEvent *)
     p.drawText(10, 20, QString::fromUtf8(
         "ЛКМ - точка, ПКМ - удалить, Space - построить, R - случайные точки, C - очистить"));
 
-    hull = buildHull();
-
     if (hull.size() > 1) {
         p.setPen(QPen(Qt::blue, 2));
         for (int i = 0; i < hull.size(); ++i) {
